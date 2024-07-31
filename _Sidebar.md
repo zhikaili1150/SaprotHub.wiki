@@ -1,1 +1,1 @@
-- [How to train your model]()
+- [How to train your model](https://github.com/LUCKYDOGQAQ/SaprotHub/wiki/How-to-train-your-model)
